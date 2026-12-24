@@ -1,0 +1,39 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secretos
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+#data
+data
+
+
+# Credenciales
+
+credentials_opensky.json
+
+
+# Material de cursada (no se versiona)
+Apuntes/
+*.pptx
+
+# Proyecto
+logs/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dbt/.user.yml
